@@ -59,3 +59,9 @@ export WALLET_URL=http://127.0.0.1:19083
 ```
 
 The [web test notes](web/README.md) describe the regression checks and the customer suite's controlled browser fixtures.
+
+## Documentation
+
+- [Specification](docs/SPEC.md): the binding requirements, with IDs cited throughout the code and tests
+- [Build plan](docs/PLAN.md): milestones and sign-off
+- [Database schema](docs/SCHEMA.md): tables, constraints and ledger triggers for each service, mapped to the invariants
